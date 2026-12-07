@@ -1,2 +1,2 @@
-# psst...
+# psst
 Nothing to see here
